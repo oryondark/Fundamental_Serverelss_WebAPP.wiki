@@ -18,7 +18,7 @@ function ajaxFileUpload(w, h){
   var formData = new FormData(form);
   $.ajax({
     type:"PUT",
-    url:"API-Gateway-PUT-Method-Endpoint",
+    url:"API-Gateway-PUT-Method-Endpoint-toDNN",
     data: formData,
     crossDomain: true,
     processData: false,
