@@ -20,7 +20,7 @@ function ajaxFileUpload(w, h){
 }
 ```
 In this example, You must develop to parse 'multipart/form-data' from you web app.<br>
-Therefore, The data pushing such as upload on Ajax always send a capsuled your data using Base64.
+Therefore, The data pushing such as upload using Ajax always send a capsuled your data using Base64.
 So Here you can see the sample to decode the capsuled data.<br>
 ``` python
 x = base64.b64decode(baseImg)
