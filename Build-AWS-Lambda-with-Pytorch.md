@@ -1,5 +1,6 @@
 let's find the pytorch=1.0 only cpu<br>
-[torch_resource_download_page](https://download.pytorch.org/whl/cpu/torch-1.0.0-cp36-cp36m-linux_x86_64.whl)<br>
+[previous whole version](https://download.pytorch.org/whl/cpu/torch_stable.html)<br>
+[torch_1.0_cpuOnly](https://download.pytorch.org/whl/cpu/torch-1.0.0-cp36-cp36m-linux_x86_64.whl)<br>
 
 remove cache and some files.<br>
 [remove_cache.py](https://github.com/oryondark/Fundamental_Serverelss_WebAPP/blob/master/remove_python_cache.py)<br>
