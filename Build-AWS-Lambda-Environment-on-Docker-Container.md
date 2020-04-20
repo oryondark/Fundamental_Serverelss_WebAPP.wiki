@@ -1,4 +1,4 @@
-**Step 1**. Download DockerFile from the below link.
+**Step 1**. Download DockerFile from the below link.<br>
 [Amazon Container repository](https://github.com/lambci/docker-lambda)
 
 **Step 2**. Build your Docker Container
