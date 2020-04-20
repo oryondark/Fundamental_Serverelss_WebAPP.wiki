@@ -5,7 +5,7 @@ remove cache and some files.<br>
 [remove_cache.py](https://github.com/oryondark/Fundamental_Serverelss_WebAPP/blob/master/remove_python_cache.py)<br>
 ```
 pip3.6 install -t . numpy 
-pip3.6 install -t . 
+pip3.6 install -t . torch-1.0.0-cp36-cp36m-linux_x86_64.whl
 cd package_directory
 python3.6 remove_cache.py
 cd torch
